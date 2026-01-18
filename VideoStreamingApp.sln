@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoStreamingApp.API", "VideoStreamingApp.API\VideoStreamingApp.API.csproj", "{2A1B3BE0-7841-41D2-B3D8-2D5834FABFAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoStreamingApp.Application", "VideoStreamingApp.Application\VideoStreamingApp.Application.csproj", "{90AA6540-46AE-1C1D-8B4A-E99C2CFEF8B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoStreamingApp.Domain", "VideoStreamingApp.Domain\VideoStreamingApp.Domain.csproj", "{5C21AB27-8DDF-6D79-7BCA-607CBA75CEC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoStreamingApp.Infrastructure", "VideoStreamingApp.Infrastructure\VideoStreamingApp.Infrastructure.csproj", "{55E7CB44-B9C0-BCCC-6862-1E25089B5063}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VideoStreamingApp.Shared", "VideoStreamingApp.Shared\VideoStreamingApp.Shared.csproj", "{2FCDD98F-16AD-2647-84D0-AA64C5805F61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2A1B3BE0-7841-41D2-B3D8-2D5834FABFAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A1B3BE0-7841-41D2-B3D8-2D5834FABFAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2A1B3BE0-7841-41D2-B3D8-2D5834FABFAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A1B3BE0-7841-41D2-B3D8-2D5834FABFAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90AA6540-46AE-1C1D-8B4A-E99C2CFEF8B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90AA6540-46AE-1C1D-8B4A-E99C2CFEF8B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90AA6540-46AE-1C1D-8B4A-E99C2CFEF8B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90AA6540-46AE-1C1D-8B4A-E99C2CFEF8B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C21AB27-8DDF-6D79-7BCA-607CBA75CEC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C21AB27-8DDF-6D79-7BCA-607CBA75CEC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C21AB27-8DDF-6D79-7BCA-607CBA75CEC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C21AB27-8DDF-6D79-7BCA-607CBA75CEC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55E7CB44-B9C0-BCCC-6862-1E25089B5063}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55E7CB44-B9C0-BCCC-6862-1E25089B5063}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55E7CB44-B9C0-BCCC-6862-1E25089B5063}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55E7CB44-B9C0-BCCC-6862-1E25089B5063}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2FCDD98F-16AD-2647-84D0-AA64C5805F61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2FCDD98F-16AD-2647-84D0-AA64C5805F61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2FCDD98F-16AD-2647-84D0-AA64C5805F61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2FCDD98F-16AD-2647-84D0-AA64C5805F61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6CA32F95-361B-4F9F-9B0C-C866515FCB65}
+	EndGlobalSection
+EndGlobal
